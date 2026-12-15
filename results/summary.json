@@ -1,0 +1,160 @@
+{
+ "national": {
+  "applications_actions_1_to_5": 10781992,
+  "withdrawn": 1538273,
+  "closed_incomplete": 581940,
+  "denied": 2103462,
+  "originated": 6197085,
+  "withdrawn_pct": 14.3,
+  "closed_incomplete_pct": 5.4,
+  "fallout_pct": 19.7,
+  "denied_pct": 19.5,
+  "originated_pct": 57.5
+ },
+ "panel": {
+  "lenders": 60,
+  "rows_total": 2278046,
+  "applications": 1557688,
+  "lenders_with_apps": 57,
+  "originated_pct": 49.5,
+  "approved_not_accepted_pct": 2.5,
+  "denied_pct": 18.2,
+  "withdrawn_pct": 18.2,
+  "closed_incomplete_pct": 11.5,
+  "fallout_pct": 29.8
+ },
+ "by_purpose": {
+  "cash_out_refi": {
+   "apps": 204645,
+   "withdrawn_pct": 29.9,
+   "incomplete_pct": 19.9,
+   "denied_pct": 18.2
+  },
+  "home_improvement": {
+   "apps": 75383,
+   "withdrawn_pct": 11.1,
+   "incomplete_pct": 22.0,
+   "denied_pct": 44.1
+  },
+  "other": {
+   "apps": 156971,
+   "withdrawn_pct": 11.4,
+   "incomplete_pct": 19.4,
+   "denied_pct": 50.6
+  },
+  "purchase": {
+   "apps": 911877,
+   "withdrawn_pct": 17.2,
+   "incomplete_pct": 6.6,
+   "denied_pct": 11.2
+  },
+  "refinance": {
+   "apps": 208809,
+   "withdrawn_pct": 19.1,
+   "incomplete_pct": 15.3,
+   "denied_pct": 15.2
+  }
+ },
+ "by_channel": {
+  "direct_retail": {
+   "apps": 1439434,
+   "withdrawn_pct": 18.5,
+   "incomplete_pct": 12.2,
+   "denied_pct": 19.1
+  },
+  "via_broker_or_correspondent": {
+   "apps": 118178,
+   "withdrawn_pct": 15.4,
+   "incomplete_pct": 3.3,
+   "denied_pct": 7.8
+  }
+ },
+ "lender_spread": {
+  "lenders_ge_500_apps": 45,
+  "fallout_p10": 12.1,
+  "fallout_median": 23.9,
+  "fallout_p90": 37.8,
+  "incomplete_p10": 0.1,
+  "incomplete_median": 2.0,
+  "incomplete_p90": 18.9,
+  "by_type_median_fallout": {
+   "bank": 25.8,
+   "credit_union": 22.0,
+   "nonbank": 21.4
+  },
+  "by_type_n": {
+   "bank": 12,
+   "credit_union": 4,
+   "nonbank": 29
+  },
+  "purchase_lenders_ge_500": 42,
+  "purchase_incomplete_p10": 0.0,
+  "purchase_incomplete_median": 0.6,
+  "purchase_incomplete_p90": 12.5,
+  "top5_lenders_share_of_incomplete_pct": 85.2
+ },
+ "denials": {
+  "denials": 283573,
+  "denials_with_reason": 283558,
+  "pct_citing_file_reason": 18.6,
+  "pct_file_reason_only": 15.8,
+  "pct_citing_incomplete": 9.4,
+  "pct_citing_unverifiable": 9.2,
+  "pct_citing_dti": 22.4,
+  "pct_citing_credit_history": 43.6,
+  "pct_citing_collateral": 11.8
+ },
+ "paperwork_loss": {
+  "applications": 224624,
+  "pct_of_applications": 14.4
+ },
+ "denial_by_dti": {
+  "<20%": {
+   "apps": 31708,
+   "denial_pct": 31.8
+  },
+  "20%-<30%": {
+   "apps": 95934,
+   "denial_pct": 16.2
+  },
+  "30%-<36%": {
+   "apps": 113213,
+   "denial_pct": 13.5
+  },
+  "36-39": {
+   "apps": 104806,
+   "denial_pct": 12.6
+  },
+  "40-44": {
+   "apps": 168147,
+   "denial_pct": 12.6
+  },
+  "45-49": {
+   "apps": 176060,
+   "denial_pct": 12.9
+  },
+  "50%-60%": {
+   "apps": 103555,
+   "denial_pct": 35.9
+  },
+  ">60%": {
+   "apps": 64805,
+   "denial_pct": 95.2
+  }
+ },
+ "prescreen": {
+  "decided_apps_with_fields": 858228,
+  "train_lenders": 28,
+  "test_lenders": 27,
+  "test_apps": 406624,
+  "test_denial_rate_pct": 11.5,
+  "auc": 0.786,
+  "top_decile_denial_rate_pct": 51.2,
+  "top_decile_share_of_denials_pct": 44.5,
+  "top_quintile_share_of_denials_pct": 58.7,
+  "bottom_half_denial_rate_pct": 4.2,
+  "dti50_flag_share_of_apps_pct": 16.6,
+  "dti50_flag_share_of_denials_pct": 46.7,
+  "dti50_flag_denial_rate_pct": 32.4
+ }
+}

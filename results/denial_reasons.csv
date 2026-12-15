@@ -1,0 +1,10 @@
+reason_code,reason,denials_citing,pct_of_denials
+1,debt_to_income,63644,22.4
+2,employment_history,6350,2.2
+3,credit_history,123503,43.6
+4,collateral,33408,11.8
+5,insufficient_cash,4446,1.6
+6,unverifiable_information,26223,9.2
+7,credit_application_incomplete,26768,9.4
+8,mortgage_insurance_denied,22,0.0
+9,other,31440,11.1
